@@ -64,6 +64,14 @@ Site de veículos com painel administrativo e integração com a API do Shopcar 
 
 [Ver a apresentação](https://www.linkedin.com/feed/update/urn:li:activity:7491292884399472640/)
 
+### API Shopcar Clasure - importação de anúncios
+
+Serviço independente para importar dados e URLs de fotos de anúncios do Shopcar. Tem credenciais por empresa e integração por fila, para reutilizar a captura em diferentes sites. Código aberto sob licença MIT.
+
+`Node.js` · `Playwright` · `Chromium` · `SQLite`
+
+[Ver o código e a documentação](https://github.com/kadubxllini/api-shopcar-clasure) · [Ver apresentação](PROJETOS.md#api-shopcar-clasure)
+
 ## Outros trabalhos
 
 Além dos sites, trabalho com **SQL, Firebird e relatórios em FastReport**, incluindo consultas, manutenção e migração de bases. O suporte me aproxima dos problemas que aparecem quando alguém realmente depende do sistema para trabalhar.
@@ -76,6 +84,7 @@ Na infraestrutura, uso **Linux, SSH, Docker e systemd** para publicar aplicaçõ
 
 | Projeto | Sobre |
 | --- | --- |
+| [API Shopcar Clasure](https://github.com/kadubxllini/api-shopcar-clasure) | Importação de anúncios do Shopcar com Node.js, Playwright, fila e credenciais por empresa. Código aberto sob licença MIT. |
 | [VesteBem](https://github.com/gDABLIUolf/progweb-lojaonline) | E-commerce acadêmico feito em equipe, com Java, Spring Boot, Vue.js e PostgreSQL. |
 | [Jarvis Acadêmico](https://github.com/kadubxllini/projeto_jarvis) | Assistente em Python para consultar PDFs com RAG e busca semântica, além de organizar tarefas e estudos. |
 | [Banco Trainner / RADAR](https://github.com/kadubxllini/banco-trainner) | Aplicação em Python e Flask para propostas, relatórios e rotinas administrativas. |
