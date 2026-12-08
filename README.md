@@ -87,7 +87,7 @@ Na infraestrutura, uso **Linux, SSH, Docker e systemd** para publicar aplicaçõ
 | [API Shopcar Clasure](https://github.com/kadubxllini/api-shopcar-clasure) | Importação de anúncios do Shopcar com Node.js, Playwright, fila e credenciais por empresa. Código aberto sob licença MIT. |
 | [VesteBem](https://github.com/gDABLIUolf/progweb-lojaonline) | E-commerce acadêmico feito em equipe, com Java, Spring Boot, Vue.js e PostgreSQL. |
 | [Jarvis Acadêmico](https://github.com/kadubxllini/projeto_jarvis) | Assistente em Python para consultar PDFs com RAG e busca semântica, além de organizar tarefas e estudos. |
-| [Banco Trainner / RADAR](https://github.com/kadubxllini/banco-trainner) | Aplicação em Python e Flask para propostas, relatórios e rotinas administrativas. |
+| [RADAR Trainner](https://github.com/kadubxllini/radar-trainner) | Aplicação em Python e Flask para propostas, relatórios e rotinas administrativas. |
 | [Controle de Faltas](https://github.com/kadubxllini/presenca) | Aplicação com Node.js, Express e SQLite para acompanhar faltas nas disciplinas da faculdade. |
 
 Os projetos misturam trabalho, estudo e ideias próprias. Alguns têm código privado; os públicos mostram outras partes do que venho aprendendo e construindo.
