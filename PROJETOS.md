@@ -74,6 +74,8 @@ Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 
 Frontend real do sistema executado localmente com empresa, vagas e contagens fictícias fornecidas por respostas de API de demonstração. Não foram usados currículos, resultados de triagem ou contas reais.
 
+Projeto de acesso restrito · Código privado
+
 ## API Shopcar Clasure
 
 API independente para capturar dados de veículos e URLs de fotos de anúncios do Shopcar. A integração usa uma fila de pedidos e credenciais próprias por empresa, permitindo reutilizar o serviço em diferentes sites. O preenchimento pode ser revisado no painel antes de salvar o anúncio.

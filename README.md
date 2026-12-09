@@ -38,7 +38,7 @@ Aplicação para trabalhar com vagas, currículos e requisitos, usando IA para a
 
 `Python` · `TypeScript` · `APIs` · `Docker`
 
-[Ver o painel com dados fictícios](PROJETOS.md#ia-seleção) · Projeto de acesso restrito
+[Ver o painel com dados fictícios](PROJETOS.md#ia-seleção) · Projeto de acesso restrito · Código privado
 
 ### barberIA - gestão e agendamento
 
