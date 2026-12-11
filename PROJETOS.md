@@ -22,17 +22,17 @@ Componentes reais do painel e da navegação renderizados em ambiente local isol
 
 [Visitar o Estocador](https://estocador.clasure.com.br)
 
-## barberIA
+## BarberIA
 
 Sistema de gestão e agendamento para barbearias. Reúne agenda, serviços, profissionais, clientes, comandas e financeiro. Entre os cuidados de implementação estão os conflitos de horário, as permissões da equipe e a separação entre estabelecimentos.
 
 Node.js, Express, EJS e SQLite.
 
-![Dashboard do barberIA com dados fictícios](assets/projects/barberia.png)
+![Dashboard do BarberIA com dados fictícios](assets/projects/barberia.png)
 
 Aplicação real executada localmente com agenda, clientes e financeiro fictícios em banco de teste isolado.
 
-[Visitar o barberIA](https://barberia.clasure.com.br)
+[Visitar o BarberIA](https://barberia.clasure.com.br)
 
 ## HEYO
 

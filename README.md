@@ -10,9 +10,9 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 
 [Ver imagens e apresentação dos projetos](PROJETOS.md)
 
-| Estocador | barberIA | HEYO |
+| Estocador | BarberIA | HEYO |
 | --- | --- | --- |
-| [![Estocador](assets/projects/estocador.png)](PROJETOS.md#estocador) | [![barberIA](assets/projects/barberia.png)](PROJETOS.md#barberia) | [![HEYO](assets/projects/heyo.png)](PROJETOS.md#heyo) |
+| [![Estocador](assets/projects/estocador.png)](PROJETOS.md#estocador) | [![BarberIA](assets/projects/barberia.png)](PROJETOS.md#barberia) | [![HEYO](assets/projects/heyo.png)](PROJETOS.md#heyo) |
 
 ## Projetos em que trabalho
 
@@ -40,13 +40,13 @@ Aplicação para trabalhar com vagas, currículos e requisitos, usando IA para a
 
 [Ver o painel com dados fictícios](PROJETOS.md#ia-seleção) · Projeto de acesso restrito · Código privado
 
-### barberIA - gestão e agendamento
+### BarberIA - gestão e agendamento
 
 Sistema para barbearias com agenda, serviços, atendimento e gestão financeira. Trabalho em questões como evitar horários conflitantes, separar os dados de cada estabelecimento e manter compatibilidade com dados antigos.
 
 `Node.js` · `Express` · `EJS` · `SQLite`
 
-[Conhecer o barberIA](https://barberia.clasure.com.br) · Código privado
+[Conhecer o BarberIA](https://barberia.clasure.com.br) · Código privado
 
 ### HEYO - loja de roupas
 
