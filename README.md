@@ -32,13 +32,13 @@ Estoque, consignação, fornecedores, vendas no PDV e repasses. É um dos projet
 
 [Acessar o Estocador](https://estocador.clasure.com.br) · Código privado
 
-### IA Seleção - apoio ao recrutamento
+### Crivo - triagem de candidatos
 
 Aplicação para trabalhar com vagas, currículos e requisitos, usando IA para apoiar a triagem. Tem processamento em segundo plano e acompanhamento do progresso das análises. A decisão final continua com o recrutador.
 
 `Python` · `TypeScript` · `APIs` · `Docker`
 
-[Ver o painel com dados fictícios](PROJETOS.md#ia-seleção) · Projeto de acesso restrito · Código privado
+[Conhecer o Crivo](https://crivo.clasure.com.br) · [Ver o painel com dados fictícios](PROJETOS.md#crivo) · Código privado
 
 ### BarberIA - gestão e agendamento
 

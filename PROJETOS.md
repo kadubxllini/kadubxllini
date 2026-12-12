@@ -64,17 +64,17 @@ TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
 
 [Visitar a Casa Reke](https://fantasias.clasure.com.br)
 
-## IA Seleção
+## Crivo
 
-Aplicação interna de apoio ao recrutamento. Importa vagas e candidatos, organiza requisitos e apresenta análises para a equipe. A triagem combina regras locais com revisão por modelos externos, mantendo a avaliação final com o recrutador.
+Triagem de candidatos da Trainner RH (antes chamada IA Seleção). Importa vagas e candidatos, organiza requisitos e apresenta análises para a equipe. A triagem combina regras locais com revisão por modelos externos, mantendo a avaliação final com o recrutador.
 
 Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 
-![Dashboard do IA Seleção com dados fictícios](assets/projects/ia-selecao.png)
+![Painel do Crivo com dados fictícios](assets/projects/ia-selecao.png)
 
 Frontend real do sistema executado localmente com empresa, vagas e contagens fictícias fornecidas por respostas de API de demonstração. Não foram usados currículos, resultados de triagem ou contas reais.
 
-Projeto de acesso restrito · Código privado
+[Conhecer o Crivo](https://crivo.clasure.com.br) · Código privado
 
 ## API Shopcar Clasure
 
