@@ -44,7 +44,7 @@ JavaScript, TypeScript, Node.js e SQLite.
 
 [Visitar a HEYO](https://useheyo.com.br)
 
-## Auto Bellini Veículos
+## Auto Bellini
 
 Site institucional e vitrine de veículos, com painel administrativo e integração com o Shopcar. A manutenção inclui a apresentação do estoque, atualização das informações e publicação na hospedagem PHP.
 
@@ -54,15 +54,15 @@ React, TypeScript, Vite, PHP e SQLite.
 
 [Visitar a Auto Bellini](https://autobelliniveiculos.com.br)
 
-## Casa Reke Fantasias
+## Casa ReKe Fantasias
 
 Vitrine e loja online ligada ao catálogo do Estocador. O projeto reúne busca, seleção de peças, contas de clientes, pedidos e integração de pagamentos. Preço e disponibilidade são conferidos no servidor.
 
 TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
 
-![Catálogo público da Casa Reke Fantasias](assets/projects/casa-reke.png)
+![Catálogo público da Casa ReKe Fantasias](assets/projects/casa-reke.png)
 
-[Visitar a Casa Reke](https://fantasias.clasure.com.br)
+[Visitar a Casa ReKe](https://fantasias.clasure.com.br)
 
 ## Crivo
 

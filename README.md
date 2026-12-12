@@ -56,7 +56,7 @@ Loja de roupas oversized e fitness integrada ao Estocador. O catálogo mantém a
 
 [Visitar a HEYO](https://useheyo.com.br) · [Ver a apresentação](PROJETOS.md#heyo) · Código privado
 
-### Auto Bellini Veículos - vitrine e estoque
+### Auto Bellini - vitrine e estoque
 
 Site de veículos com painel administrativo e integração com a API do Shopcar para trabalhar com o estoque da loja.
 
