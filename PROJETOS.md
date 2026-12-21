@@ -66,13 +66,13 @@ TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
 
 ## Crivo
 
-Triagem de candidatos da Trainner RH (antes chamada IA Seleção). Importa vagas e candidatos, organiza requisitos e apresenta análises para a equipe. A triagem combina regras locais com revisão por modelos externos, mantendo a avaliação final com o recrutador.
+Triagem de candidatos com evidência, criada pela Clasure em parceria com a Trainner RH (antes chamada IA Seleção) e em uso no dia a dia de um RH. Regras rastreáveis conferem cada requisito de todos os candidatos de uma vaga, e a IA lê somente os melhores, com dados pessoais removidos antes do envio e teto de gasto por dia. Cada nota mostra o trecho do currículo que a comprova, o que não atende e o que falta confirmar. A decisão final continua com o recrutador.
 
 Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 
-![Painel do Crivo com dados fictícios](assets/projects/ia-selecao.png)
+![Tela ilustrativa do Crivo, com pessoas e dados fictícios](assets/projects/crivo.png)
 
-Frontend real do sistema executado localmente com empresa, vagas e contagens fictícias fornecidas por respostas de API de demonstração. Não foram usados currículos, resultados de triagem ou contas reais.
+Captura do site público, com ranking e candidatos fictícios. Nenhum currículo, resultado de triagem ou conta real aparece.
 
 [Conhecer o Crivo](https://crivo.clasure.com.br) · Código privado
 
