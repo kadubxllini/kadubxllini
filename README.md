@@ -10,9 +10,9 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 
 [Ver imagens e apresentação dos projetos](PROJETOS.md)
 
-| Estocador | BarberIA | HEYO |
-| --- | --- | --- |
-| [![Estocador](assets/projects/estocador.png)](PROJETOS.md#estocador) | [![BarberIA](assets/projects/barberia.png)](PROJETOS.md#barberia) | [![HEYO](assets/projects/heyo.png)](PROJETOS.md#heyo) |
+| Estocador | Crivo | BarberIA | HEYO |
+| --- | --- | --- | --- |
+| [![Estocador](assets/projects/estocador.png)](PROJETOS.md#estocador) | [![Crivo](assets/projects/crivo-ranking.png)](PROJETOS.md#crivo) | [![BarberIA](assets/projects/barberia.png)](PROJETOS.md#barberia) | [![HEYO](assets/projects/heyo.png)](PROJETOS.md#heyo) |
 
 ## Projetos em que trabalho
 
@@ -32,13 +32,15 @@ Estoque, consignação, fornecedores, vendas no PDV e repasses. É um dos projet
 
 [Acessar o Estocador](https://estocador.clasure.com.br) · Código privado
 
-### Crivo - triagem de candidatos
+### Crivo - triagem de candidatos com evidência
 
-Aplicação para trabalhar com vagas, currículos e requisitos, usando IA para apoiar a triagem. Tem processamento em segundo plano e acompanhamento do progresso das análises. A decisão final continua com o recrutador.
+Triagem de candidatos criada com a Trainner RH e em uso no dia a dia de um RH. Regras rastreáveis conferem cada requisito de todos os candidatos de uma vaga, e a IA lê só os melhores, com dados pessoais removidos antes do envio e teto de gasto por dia. Cada nota mostra o trecho do currículo que a comprova, o que não atende e o que falta confirmar. A decisão final continua com o recrutador.
 
-`Python` · `TypeScript` · `APIs` · `Docker`
+`Python` · `FastAPI` · `Next.js` · `TypeScript` · `SQLite` · `Docker`
 
-[Conhecer o Crivo](https://crivo.clasure.com.br) · [Ver o painel com dados fictícios](PROJETOS.md#crivo) · Código privado
+[![Ranking de candidatos do Crivo, com dados fictícios](assets/projects/crivo-ranking.png)](PROJETOS.md#crivo)
+
+[Conhecer o Crivo](https://crivo.clasure.com.br) · [Ver mais telas do sistema](PROJETOS.md#crivo) · Código privado
 
 ### BarberIA - gestão e agendamento
 
@@ -67,6 +69,8 @@ Site de veículos com painel administrativo e integração com a API do Shopcar 
 ### API Shopcar Clasure - importação de anúncios
 
 Serviço independente para importar dados e URLs de fotos de anúncios do Shopcar. Tem credenciais por empresa e integração por fila, para reutilizar a captura em diferentes sites. Código aberto sob licença MIT.
+
+[![API Shopcar Clasure lendo um anúncio fictício](assets/projects/api-shopcar.png)](PROJETOS.md#api-shopcar-clasure)
 
 `Node.js` · `Playwright` · `Chromium` · `SQLite`
 

@@ -70,9 +70,13 @@ Triagem de candidatos com evidência, criada pela Clasure em parceria com a Trai
 
 Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 
-![Tela ilustrativa do Crivo, com pessoas e dados fictícios](assets/projects/crivo.png)
+![Início do Crivo, com as vagas abertas e quantos candidatos já foram avaliados](assets/projects/crivo-inicio.png)
 
-Captura do site público, com ranking e candidatos fictícios. Nenhum currículo, resultado de triagem ou conta real aparece.
+![Ranking de candidatos de uma vaga no Crivo](assets/projects/crivo-ranking.png)
+
+![Evidências de um candidato no Crivo: cada requisito com o trecho do currículo que o comprova](assets/projects/crivo-evidencias.png)
+
+Telas reais do sistema, executado localmente com uma empresa, vagas e candidatos fictícios criados só para esta demonstração. A triagem foi rodada de verdade, com as regras locais. Nenhum currículo, candidato ou conta real aparece.
 
 [Conhecer o Crivo](https://crivo.clasure.com.br) · Código privado
 
@@ -81,6 +85,10 @@ Captura do site público, com ranking e candidatos fictícios. Nenhum currículo
 API independente para capturar dados de veículos e URLs de fotos de anúncios do Shopcar. A integração usa uma fila de pedidos e credenciais próprias por empresa, permitindo reutilizar o serviço em diferentes sites. O preenchimento pode ser revisado no painel antes de salvar o anúncio.
 
 Node.js, Playwright, Chromium e SQLite. Código aberto sob licença MIT.
+
+![Saída do parser da API Shopcar em um anúncio fictício](assets/projects/api-shopcar.png)
+
+Saída real do parser da API, executado sobre um anúncio de exemplo criado para esta demonstração.
 
 [Ver o repositório, a documentação e os exemplos](https://github.com/kadubxllini/api-shopcar-clasure)
 
