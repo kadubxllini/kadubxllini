@@ -66,7 +66,7 @@ TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
 
 ## Crivo
 
-Triagem de candidatos com evidência, criada pela Clasure em parceria com a Trainner RH (antes chamada IA Seleção) e em uso no dia a dia de um RH. Regras rastreáveis conferem cada requisito de todos os candidatos de uma vaga, e a IA lê somente os melhores, com dados pessoais removidos antes do envio e teto de gasto por dia. Cada nota mostra o trecho do currículo que a comprova, o que não atende e o que falta confirmar. A decisão final continua com o recrutador.
+Triagem de candidatos com evidência, criada pela Clasure em parceria com a Trainner RH e em uso no dia a dia de um RH. Regras rastreáveis conferem cada requisito de todos os candidatos de uma vaga, e a IA lê somente os melhores, com dados pessoais removidos antes do envio e teto de gasto por dia. Cada nota mostra o trecho do currículo que a comprova, o que não atende e o que falta confirmar. A decisão final continua com o recrutador.
 
 Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 
