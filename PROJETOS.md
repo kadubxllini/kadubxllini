@@ -34,36 +34,6 @@ Aplicação real executada localmente com agenda, clientes e financeiro fictíci
 
 [Visitar o BarberIA](https://barberia.clasure.com.br)
 
-## HEYO
-
-Loja de roupas oversized e fitness integrada ao Estocador. O sistema de estoque fornece produtos, fotos e disponibilidade; a loja organiza a apresentação das peças, as contas de clientes e os pedidos.
-
-JavaScript, TypeScript, Node.js e SQLite.
-
-![Loja HEYO](assets/projects/heyo.png)
-
-[Visitar a HEYO](https://useheyo.com.br)
-
-## Auto Bellini
-
-Site institucional e vitrine de veículos, com painel administrativo e integração com o Shopcar. A manutenção inclui a apresentação do estoque, atualização das informações e publicação na hospedagem PHP.
-
-React, TypeScript, Vite, PHP e SQLite.
-
-![Site da Auto Bellini Veículos](assets/projects/auto-bellini.png)
-
-[Visitar a Auto Bellini](https://autobelliniveiculos.com.br)
-
-## Casa ReKe Fantasias
-
-Vitrine e loja online ligada ao catálogo do Estocador. O projeto reúne busca, seleção de peças, contas de clientes, pedidos e integração de pagamentos. Preço e disponibilidade são conferidos no servidor.
-
-TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
-
-![Catálogo público da Casa ReKe Fantasias](assets/projects/casa-reke.png)
-
-[Visitar a Casa ReKe](https://fantasias.clasure.com.br)
-
 ## Crivo
 
 Triagem de candidatos com evidência, criada pela Clasure em parceria com a Trainner RH e em uso no dia a dia de um RH. Regras rastreáveis conferem cada requisito de todos os candidatos de uma vaga, e a IA lê somente os melhores, com dados pessoais removidos antes do envio e teto de gasto por dia. Cada nota mostra o trecho do currículo que a comprova, o que não atende e o que falta confirmar. A decisão final continua com o recrutador.
@@ -79,6 +49,36 @@ Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 Telas reais do sistema, executado localmente com uma empresa, vagas e candidatos fictícios criados só para esta demonstração. A triagem foi rodada de verdade, com as regras locais. Nenhum currículo, candidato ou conta real aparece.
 
 [Conhecer o Crivo](https://crivo.clasure.com.br) · Código privado
+
+## Auto Bellini
+
+Site institucional e vitrine de veículos, com painel administrativo e integração com o Shopcar. A manutenção inclui a apresentação do estoque, atualização das informações e publicação na hospedagem PHP.
+
+React, TypeScript, Vite, PHP e SQLite.
+
+![Site da Auto Bellini Veículos](assets/projects/auto-bellini.png)
+
+[Visitar a Auto Bellini](https://autobelliniveiculos.com.br)
+
+## HEYO
+
+Loja de roupas oversized e fitness integrada ao Estocador. O sistema de estoque fornece produtos, fotos e disponibilidade; a loja organiza a apresentação das peças, as contas de clientes e os pedidos.
+
+JavaScript, TypeScript, Node.js e SQLite.
+
+![Loja HEYO](assets/projects/heyo.png)
+
+[Visitar a HEYO](https://useheyo.com.br)
+
+## Casa ReKe Fantasias
+
+Vitrine e loja online ligada ao catálogo do Estocador. O projeto reúne busca, seleção de peças, contas de clientes, pedidos e integração de pagamentos. Preço e disponibilidade são conferidos no servidor.
+
+TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
+
+![Catálogo público da Casa ReKe Fantasias](assets/projects/casa-reke.png)
+
+[Visitar a Casa ReKe](https://fantasias.clasure.com.br)
 
 ## API Shopcar Clasure
 

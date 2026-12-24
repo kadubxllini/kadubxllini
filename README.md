@@ -13,11 +13,11 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 <table>
   <tr>
     <td width="50%" align="center"><strong>Estocador</strong><br><a href="PROJETOS.md#estocador"><img src="assets/projects/miniaturas/estocador.png" alt="Estocador" width="100%"></a></td>
-    <td width="50%" align="center"><strong>Crivo</strong><br><a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Crivo" width="100%"></a></td>
+    <td width="50%" align="center"><strong>BarberIA</strong><br><a href="PROJETOS.md#barberia"><img src="assets/projects/miniaturas/barberia.png" alt="BarberIA" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><strong>BarberIA</strong><br><a href="PROJETOS.md#barberia"><img src="assets/projects/miniaturas/barberia.png" alt="BarberIA" width="100%"></a></td>
-    <td width="50%" align="center"><strong>HEYO</strong><br><a href="PROJETOS.md#heyo"><img src="assets/projects/miniaturas/heyo.png" alt="HEYO" width="100%"></a></td>
+    <td width="50%" align="center"><strong>Crivo</strong><br><a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Crivo" width="100%"></a></td>
+    <td width="50%" align="center"><strong>Auto Bellini</strong><br><a href="PROJETOS.md#auto-bellini"><img src="assets/projects/miniaturas/auto-bellini.png" alt="Auto Bellini" width="100%"></a></td>
   </tr>
 </table>
 
@@ -41,7 +41,7 @@ Cuidava do cadastro e da divulgação de vagas, prestava suporte técnico e trab
 
 Na Clasure, desenvolvemos sites e sistemas para empresas. Trabalho no desenvolvimento das aplicações, nas integrações e na publicação.
 
-[![Página inicial da Clasure](assets/projects/clasure.png)](PROJETOS.md#clasure)
+<a href="PROJETOS.md#clasure"><img src="assets/projects/miniaturas/clasure.png" alt="Página inicial da Clasure" width="100%"></a>
 
 [Visitar a Clasure](https://clasure.com.br/) · [Ver apresentação](PROJETOS.md#clasure)
 
@@ -51,17 +51,9 @@ Estoque, consignação, fornecedores, vendas no PDV e repasses. É um dos projet
 
 `TypeScript` · `React` · `Next.js` · `Prisma` · `SQLite`
 
+<a href="PROJETOS.md#estocador"><img src="assets/projects/miniaturas/estocador.png" alt="Painel do Estocador com dados fictícios" width="100%"></a>
+
 [Acessar o Estocador](https://estocador.clasure.com.br) · Código privado
-
-### Crivo - triagem de candidatos com evidência
-
-Triagem de candidatos criada com a Trainner RH e em uso no dia a dia de um RH. Regras rastreáveis conferem cada requisito de todos os candidatos de uma vaga, e a IA lê só os melhores, com dados pessoais removidos antes do envio e teto de gasto por dia. Cada nota mostra o trecho do currículo que a comprova, o que não atende e o que falta confirmar. A decisão final continua com o recrutador.
-
-`Python` · `FastAPI` · `Next.js` · `TypeScript` · `SQLite` · `Docker`
-
-[![Ranking de candidatos do Crivo, com dados fictícios](assets/projects/crivo-ranking.png)](PROJETOS.md#crivo)
-
-[Conhecer o Crivo](https://crivo.clasure.com.br) · [Ver mais telas do sistema](PROJETOS.md#crivo) · Código privado
 
 ### BarberIA - gestão e agendamento
 
@@ -69,15 +61,19 @@ Sistema para barbearias com agenda, serviços, atendimento e gestão financeira.
 
 `Node.js` · `Express` · `EJS` · `SQLite`
 
+<a href="PROJETOS.md#barberia"><img src="assets/projects/miniaturas/barberia.png" alt="Painel do BarberIA com dados fictícios" width="100%"></a>
+
 [Conhecer o BarberIA](https://barberia.clasure.com.br) · Código privado
 
-### HEYO - loja de roupas
+### Crivo - triagem de candidatos com evidência
 
-Loja de roupas oversized e fitness integrada ao Estocador. O catálogo mantém a ligação entre cada peça, suas opções de cor e tamanho e o estoque de origem; a loja reúne vitrine, contas de clientes e pedidos.
+Triagem de candidatos criada com a Trainner RH e em uso no dia a dia de um RH. Regras rastreáveis conferem cada requisito de todos os candidatos de uma vaga, e a IA lê só os melhores, com dados pessoais removidos antes do envio e teto de gasto por dia. Cada nota mostra o trecho do currículo que a comprova, o que não atende e o que falta confirmar. A decisão final continua com o recrutador.
 
-`JavaScript` · `TypeScript` · `Node.js` · `SQLite`
+`Python` · `FastAPI` · `Next.js` · `TypeScript` · `SQLite` · `Docker`
 
-[Visitar a HEYO](https://useheyo.com.br) · [Ver a apresentação](PROJETOS.md#heyo) · Código privado
+<a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Ranking de candidatos do Crivo, com dados fictícios" width="100%"></a>
+
+[Conhecer o Crivo](https://crivo.clasure.com.br) · [Ver mais telas do sistema](PROJETOS.md#crivo) · Código privado
 
 ### Auto Bellini - vitrine e estoque
 
@@ -85,15 +81,27 @@ Site de veículos com painel administrativo e integração com a API do Shopcar 
 
 `React` · `TypeScript` · `PHP` · `SQLite`
 
+<a href="PROJETOS.md#auto-bellini"><img src="assets/projects/miniaturas/auto-bellini.png" alt="Site da Auto Bellini Veículos" width="100%"></a>
+
 [Ver a apresentação](https://www.linkedin.com/feed/update/urn:li:activity:7491292884399472640/)
+
+### HEYO - loja de roupas
+
+Loja de roupas oversized e fitness integrada ao Estocador. O catálogo mantém a ligação entre cada peça, suas opções de cor e tamanho e o estoque de origem; a loja reúne vitrine, contas de clientes e pedidos.
+
+`JavaScript` · `TypeScript` · `Node.js` · `SQLite`
+
+<a href="PROJETOS.md#heyo"><img src="assets/projects/miniaturas/heyo.png" alt="Loja HEYO" width="100%"></a>
+
+[Visitar a HEYO](https://useheyo.com.br) · [Ver a apresentação](PROJETOS.md#heyo) · Código privado
 
 ### API Shopcar Clasure - importação de anúncios
 
 Serviço independente para importar dados e URLs de fotos de anúncios do Shopcar. Tem credenciais por empresa e integração por fila, para reutilizar a captura em diferentes sites. Código aberto sob licença MIT.
 
-[![API Shopcar Clasure lendo um anúncio fictício](assets/projects/api-shopcar.png)](PROJETOS.md#api-shopcar-clasure)
-
 `Node.js` · `Playwright` · `Chromium` · `SQLite`
+
+<a href="PROJETOS.md#api-shopcar-clasure"><img src="assets/projects/miniaturas/api-shopcar.png" alt="API Shopcar Clasure lendo um anúncio fictício" width="100%"></a>
 
 [Ver o código e a documentação](https://github.com/kadubxllini/api-shopcar-clasure) · [Ver apresentação](PROJETOS.md#api-shopcar-clasure)
 
@@ -107,13 +115,28 @@ Na infraestrutura, uso **Linux, SSH, Docker e systemd** para publicar aplicaçõ
 
 ## Projetos com código público
 
-| Projeto | Sobre |
-| --- | --- |
-| [API Shopcar Clasure](https://github.com/kadubxllini/api-shopcar-clasure) | Importação de anúncios do Shopcar com Node.js, Playwright, fila e credenciais por empresa. Código aberto sob licença MIT. |
-| [VesteBem](https://github.com/gDABLIUolf/progweb-lojaonline) | E-commerce acadêmico feito em equipe, com Java, Spring Boot, Vue.js e PostgreSQL. |
-| [Jarvis Acadêmico](https://github.com/kadubxllini/projeto_jarvis) | Assistente em Python para consultar PDFs com RAG e busca semântica, além de organizar tarefas e estudos. |
-| [RADAR Trainner](https://github.com/kadubxllini/radar-trainner) | Painel em Python e Flask para acompanhar vagas, processos de recrutamento e movimentações diárias. |
-| [Controle de Faltas](https://github.com/kadubxllini/presenca) | Aplicação com Node.js, Express e SQLite para acompanhar faltas nas disciplinas da faculdade. |
+<table>
+  <tr>
+    <td width="45%"><a href="https://github.com/kadubxllini/api-shopcar-clasure"><img src="assets/projects/miniaturas/api-shopcar.png" alt="Tela do projeto API Shopcar Clasure" width="100%"></a></td>
+    <td width="55%"><strong><a href="https://github.com/kadubxllini/api-shopcar-clasure">API Shopcar Clasure</a></strong><br>Importação de anúncios do Shopcar com Node.js, Playwright, fila e credenciais por empresa. Código aberto sob licença MIT.</td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://github.com/gDABLIUolf/progweb-lojaonline"><img src="assets/projects/miniaturas/vestebem.png" alt="Tela do projeto VesteBem" width="100%"></a></td>
+    <td width="55%"><strong><a href="https://github.com/gDABLIUolf/progweb-lojaonline">VesteBem</a></strong><br>E-commerce acadêmico feito em equipe, com Java, Spring Boot, Vue.js e PostgreSQL.</td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://github.com/kadubxllini/projeto_jarvis"><img src="assets/projects/miniaturas/jarvis.png" alt="Tela do projeto Jarvis Acadêmico" width="100%"></a></td>
+    <td width="55%"><strong><a href="https://github.com/kadubxllini/projeto_jarvis">Jarvis Acadêmico</a></strong><br>Assistente em Python para consultar PDFs com RAG e busca semântica, além de organizar tarefas e estudos.</td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://github.com/kadubxllini/radar-trainner"><img src="assets/projects/miniaturas/radar.png" alt="Tela do projeto RADAR Trainner" width="100%"></a></td>
+    <td width="55%"><strong><a href="https://github.com/kadubxllini/radar-trainner">RADAR Trainner</a></strong><br>Painel em Python e Flask para acompanhar vagas, processos de recrutamento e movimentações diárias.</td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://github.com/kadubxllini/presenca"><img src="assets/projects/miniaturas/presenca.png" alt="Tela do projeto Controle de Faltas" width="100%"></a></td>
+    <td width="55%"><strong><a href="https://github.com/kadubxllini/presenca">Controle de Faltas</a></strong><br>Aplicação com Node.js, Express e SQLite para acompanhar faltas nas disciplinas da faculdade.</td>
+  </tr>
+</table>
 
 Os projetos misturam trabalho, estudo e ideias próprias. Alguns têm código privado; os públicos mostram outras partes do que venho aprendendo e construindo.
 
