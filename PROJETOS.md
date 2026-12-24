@@ -92,8 +92,5 @@ Saída real do parser da API, executado sobre um anúncio de exemplo criado para
 
 [Ver o repositório, a documentação e os exemplos](https://github.com/kadubxllini/api-shopcar-clasure)
 
-## Sobre as imagens
-
-Capturas feitas em novembro de 2026. As vitrines foram capturadas em páginas públicas. Os dashboards foram renderizados localmente com dados sintéticos, conforme descrito em cada projeto. As demonstrações não representam resultados comerciais nem dados de clientes. Os links de cada projeto indicam quando há código público disponível.
 
 [Voltar ao perfil](README.md)
