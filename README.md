@@ -10,9 +10,20 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 
 [Ver imagens e apresentação dos projetos](PROJETOS.md)
 
-| Estocador | Crivo | BarberIA | HEYO |
-| --- | --- | --- | --- |
-| [![Estocador](assets/projects/estocador.png)](PROJETOS.md#estocador) | [![Crivo](assets/projects/crivo-ranking.png)](PROJETOS.md#crivo) | [![BarberIA](assets/projects/barberia.png)](PROJETOS.md#barberia) | [![HEYO](assets/projects/heyo.png)](PROJETOS.md#heyo) |
+<table>
+  <tr>
+    <th width="25%">Estocador</th>
+    <th width="25%">Crivo</th>
+    <th width="25%">BarberIA</th>
+    <th width="25%">HEYO</th>
+  </tr>
+  <tr>
+    <td width="25%"><a href="PROJETOS.md#estocador"><img src="assets/projects/miniaturas/estocador.png" alt="Estocador" width="100%"></a></td>
+    <td width="25%"><a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Crivo" width="100%"></a></td>
+    <td width="25%"><a href="PROJETOS.md#barberia"><img src="assets/projects/miniaturas/barberia.png" alt="BarberIA" width="100%"></a></td>
+    <td width="25%"><a href="PROJETOS.md#heyo"><img src="assets/projects/miniaturas/heyo.png" alt="HEYO" width="100%"></a></td>
+  </tr>
+</table>
 
 ## Experiência
 
