@@ -1,6 +1,6 @@
 # Kadu Bellini
 
-Estudo **Sistemas de Informação na UFMS**, trabalho com suporte na **Malti Sistemas** e também atuo na **Trainner RH**, em Campo Grande, MS.
+Estudo **Sistemas de Informação na UFMS**, trabalho com suporte na **Malti Sistemas** e desenvolvo sistemas e automações para a **Trainner RH**, em Campo Grande, MS.
 
 Boa parte dos meus projetos começa com alguma coisa que vejo no dia a dia: uma rotina repetitiva, dados espalhados ou um sistema que poderia ser mais fácil de usar. Gosto de entender o processo, montar a solução e acompanhar o que acontece depois que ela entra em uso.
 
