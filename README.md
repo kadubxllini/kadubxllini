@@ -6,7 +6,7 @@ Boa parte dos meus projetos começa com alguma coisa que vejo no dia a dia: uma 
 
 Trabalho com desenvolvimento web, integrações e automação. Também cuido da implantação e manutenção das aplicações em Linux.
 
-[LinkedIn](https://www.linkedin.com/in/kadubxllini/) · [Clasure](https://clasure.com.br) · [Estocador](https://estocador.clasure.com.br)
+[**Meu portfólio**](https://kadubxllini.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/kadubxllini/) · [Clasure](https://clasure.com.br) · [Estocador](https://estocador.clasure.com.br)
 
 [Ver imagens e apresentação dos projetos](PROJETOS.md)
 
