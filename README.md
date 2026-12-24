@@ -12,16 +12,12 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 
 <table>
   <tr>
-    <th width="25%">Estocador</th>
-    <th width="25%">Crivo</th>
-    <th width="25%">BarberIA</th>
-    <th width="25%">HEYO</th>
+    <td width="50%" align="center"><strong>Estocador</strong><br><a href="PROJETOS.md#estocador"><img src="assets/projects/miniaturas/estocador.png" alt="Estocador" width="100%"></a></td>
+    <td width="50%" align="center"><strong>Crivo</strong><br><a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Crivo" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="25%"><a href="PROJETOS.md#estocador"><img src="assets/projects/miniaturas/estocador.png" alt="Estocador" width="100%"></a></td>
-    <td width="25%"><a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Crivo" width="100%"></a></td>
-    <td width="25%"><a href="PROJETOS.md#barberia"><img src="assets/projects/miniaturas/barberia.png" alt="BarberIA" width="100%"></a></td>
-    <td width="25%"><a href="PROJETOS.md#heyo"><img src="assets/projects/miniaturas/heyo.png" alt="HEYO" width="100%"></a></td>
+    <td width="50%" align="center"><strong>BarberIA</strong><br><a href="PROJETOS.md#barberia"><img src="assets/projects/miniaturas/barberia.png" alt="BarberIA" width="100%"></a></td>
+    <td width="50%" align="center"><strong>HEYO</strong><br><a href="PROJETOS.md#heyo"><img src="assets/projects/miniaturas/heyo.png" alt="HEYO" width="100%"></a></td>
   </tr>
 </table>
 
