@@ -14,6 +14,20 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 | --- | --- | --- | --- |
 | [![Estocador](assets/projects/estocador.png)](PROJETOS.md#estocador) | [![Crivo](assets/projects/crivo-ranking.png)](PROJETOS.md#crivo) | [![BarberIA](assets/projects/barberia.png)](PROJETOS.md#barberia) | [![HEYO](assets/projects/heyo.png)](PROJETOS.md#heyo) |
 
+## Experiência
+
+**Malti Sistemas** · Analista de suporte · julho de 2026 até hoje
+
+Atendo quem usa o MaltiUp no dia a dia: tiro dúvidas, investigo erros e inconsistências e acompanho cada chamado até a solução. Quando um cliente precisa de um relatório sob medida, eu desenvolvo com SQL e FastReport.
+
+**Trainner RH** · Prestador de serviço · julho de 2026 até hoje
+
+Desenvolvo sistemas e automatizo processos da empresa, da criação à divulgação das vagas. Foi nessa fase que o RADAR, painel que acompanha os processos de recrutamento, ganhou sua versão mais completa.
+
+**Trainner RH** · Estagiário · março de 2024 a junho de 2026
+
+Cuidava do cadastro e da divulgação de vagas, prestava suporte técnico e trabalhava com bancos de dados. Estudando como melhorar o trabalho, automatizei vários processos internos, criei ferramentas para a equipe e desenvolvi a primeira versão do RADAR, em Python e Flask.
+
 ## Projetos em que trabalho
 
 ### Clasure - sites e sistemas para empresas
@@ -91,7 +105,7 @@ Na infraestrutura, uso **Linux, SSH, Docker e systemd** para publicar aplicaçõ
 | [API Shopcar Clasure](https://github.com/kadubxllini/api-shopcar-clasure) | Importação de anúncios do Shopcar com Node.js, Playwright, fila e credenciais por empresa. Código aberto sob licença MIT. |
 | [VesteBem](https://github.com/gDABLIUolf/progweb-lojaonline) | E-commerce acadêmico feito em equipe, com Java, Spring Boot, Vue.js e PostgreSQL. |
 | [Jarvis Acadêmico](https://github.com/kadubxllini/projeto_jarvis) | Assistente em Python para consultar PDFs com RAG e busca semântica, além de organizar tarefas e estudos. |
-| [RADAR Trainner](https://github.com/kadubxllini/radar-trainner) | Aplicação em Python e Flask para propostas, relatórios e rotinas administrativas. |
+| [RADAR Trainner](https://github.com/kadubxllini/radar-trainner) | Painel em Python e Flask para acompanhar vagas, processos de recrutamento e movimentações diárias. |
 | [Controle de Faltas](https://github.com/kadubxllini/presenca) | Aplicação com Node.js, Express e SQLite para acompanhar faltas nas disciplinas da faculdade. |
 
 Os projetos misturam trabalho, estudo e ideias próprias. Alguns têm código privado; os públicos mostram outras partes do que venho aprendendo e construindo.
