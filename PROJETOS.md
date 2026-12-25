@@ -23,19 +23,19 @@ Gestão de estoque, consignação, vendas e repasses para brechós e lojas. O tr
 
 TypeScript, React, Next.js, Prisma e SQLite.
 
-![Página inicial do estocador com o mascote Bipe em cima do notebook](assets/projects/estocador.png)
+![Visão geral do estocador com vendas, repasses e estoque de uma loja fictícia](assets/projects/estocador-painel.png)
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/projects/estocador-painel.png" alt="Visão geral do estocador com vendas, repasses e estoque de uma loja fictícia" width="100%"><br>Visão geral de uma loja fictícia.</td>
     <td width="50%" valign="top"><img src="assets/projects/estocador-pdv.png" alt="PDV do estocador com três peças no carrinho e o valor a repassar aos fornecedores" width="100%"><br>Venda no PDV, com a parte de cada fornecedor.</td>
+    <td width="50%" valign="top"><img src="assets/projects/estocador-fornecedores.png" alt="Fornecedores do estocador com os repasses pendentes, todos fictícios" width="100%"><br>Quanto falta repassar a cada fornecedor.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/projects/estocador-fornecedores.png" alt="Fornecedores do estocador com os repasses pendentes, todos fictícios" width="100%"><br>Quanto falta repassar a cada fornecedor.</td>
+    <td width="50%" valign="top"><img src="assets/projects/estocador.png" alt="Página inicial do estocador com o mascote Bipe em cima do notebook" width="100%"><br>Página pública, com o Bipe, o mascote.</td>
   </tr>
 </table>
 
-Página pública e telas reais do sistema, executado localmente com uma loja fictícia: peças, fornecedoras, clientes e vendas foram inventados para esta demonstração.
+Telas reais do sistema, executado localmente com uma loja fictícia: peças, fornecedoras, clientes e vendas foram inventados para esta demonstração. A última é a página pública.
 
 [Visitar o Estocador](https://estocador.clasure.com.br)
 
@@ -67,19 +67,19 @@ Triagem de candidatos com evidência, criada pela Clasure em parceria com a Trai
 
 Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 
-![Página inicial do Crivo com o mascote Faro segurando um currículo](assets/projects/crivo.png)
+![Ranking de candidatos fictícios de uma vaga no Crivo](assets/projects/crivo-ranking.png)
 
 <table>
   <tr>
+    <td width="50%" valign="top"><img src="assets/projects/crivo-evidencias.png" alt="Evidências de um candidato fictício no Crivo, requisito por requisito" width="100%"><br>O trecho do currículo que comprova cada requisito.</td>
     <td width="50%" valign="top"><img src="assets/projects/crivo-inicio.png" alt="Início do Crivo com as vagas abertas e quantos candidatos já foram avaliados" width="100%"><br>Vagas abertas, com candidatos fictícios.</td>
-    <td width="50%" valign="top"><img src="assets/projects/crivo-ranking.png" alt="Ranking de candidatos fictícios de uma vaga no Crivo" width="100%"><br>Ranking de uma vaga.</td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><img src="assets/projects/crivo-evidencias.png" alt="Evidências de um candidato fictício no Crivo, requisito por requisito" width="100%"><br>O trecho do currículo que comprova cada requisito.</td>
+    <td width="50%" valign="top"><img src="assets/projects/crivo.png" alt="Página inicial do Crivo com o mascote Faro segurando um currículo" width="100%"><br>Página pública, com o Faro, o mascote.</td>
   </tr>
 </table>
 
-Página pública e telas reais do sistema, executado localmente com uma empresa, vagas e candidatos fictícios criados só para esta demonstração. A triagem foi rodada de verdade, com as regras locais. Nenhum currículo, candidato ou conta real aparece.
+Telas reais do sistema, executado localmente com uma empresa, vagas e candidatos fictícios criados só para esta demonstração. A triagem foi rodada de verdade, com as regras locais. Nenhum currículo, candidato ou conta real aparece. A última é a página pública.
 
 [Conhecer o Crivo](https://crivo.clasure.com.br) · Código privado
 

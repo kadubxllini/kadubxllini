@@ -51,7 +51,7 @@ Estoque, consignação, fornecedores, vendas no PDV e repasses. É um dos projet
 
 `TypeScript` · `React` · `Next.js` · `Prisma` · `SQLite`
 
-<a href="PROJETOS.md#estocador"><img src="assets/projects/miniaturas/estocador.png" alt="Página inicial do Estocador, com o mascote Bipe" width="100%"></a>
+<a href="PROJETOS.md#estocador"><img src="assets/projects/miniaturas/estocador.png" alt="Painel do Estocador com dados fictícios" width="100%"></a>
 
 [Acessar o Estocador](https://estocador.clasure.com.br) · [Ver mais telas do sistema](PROJETOS.md#estocador) · Código privado
 
@@ -71,7 +71,7 @@ Triagem de candidatos criada com a Trainner RH e em uso no dia a dia de um RH. R
 
 `Python` · `FastAPI` · `Next.js` · `TypeScript` · `SQLite` · `Docker`
 
-<a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Página inicial do Crivo, com o mascote Faro" width="100%"></a>
+<a href="PROJETOS.md#crivo"><img src="assets/projects/miniaturas/crivo.png" alt="Ranking de candidatos do Crivo, com dados fictícios" width="100%"></a>
 
 [Conhecer o Crivo](https://crivo.clasure.com.br) · [Ver mais telas do sistema](PROJETOS.md#crivo) · Código privado
 
