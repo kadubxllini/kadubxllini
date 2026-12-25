@@ -8,6 +8,13 @@ Na Clasure, desenvolvemos sites e sistemas para empresas. O site institucional a
 
 ![Página inicial da Clasure](assets/projects/clasure.png)
 
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/clasure-servicos.png" alt="Seção de serviços da Clasure: sites, sistemas sob medida e automações" width="100%"><br>Serviços, na página inicial.</td>
+    <td width="50%" valign="top"><img src="assets/projects/clasure-projetos.png" alt="Página de projetos da Clasure" width="100%"><br>Página de projetos.</td>
+  </tr>
+</table>
+
 [Visitar a Clasure](https://clasure.com.br/)
 
 ## Estocador
@@ -16,9 +23,19 @@ Gestão de estoque, consignação, vendas e repasses para brechós e lojas. O tr
 
 TypeScript, React, Next.js, Prisma e SQLite.
 
-![Dashboard do Estocador com dados fictícios](assets/projects/estocador.png)
+![Página inicial do estocador com o mascote Bipe em cima do notebook](assets/projects/estocador.png)
 
-Componentes reais do painel e da navegação renderizados em ambiente local isolado, com respostas de API fictícias. Nenhuma conta, venda ou banco de produção foi usado.
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/estocador-painel.png" alt="Visão geral do estocador com vendas, repasses e estoque de uma loja fictícia" width="100%"><br>Visão geral de uma loja fictícia.</td>
+    <td width="50%" valign="top"><img src="assets/projects/estocador-pdv.png" alt="PDV do estocador com três peças no carrinho e o valor a repassar aos fornecedores" width="100%"><br>Venda no PDV, com a parte de cada fornecedor.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/estocador-fornecedores.png" alt="Fornecedores do estocador com os repasses pendentes, todos fictícios" width="100%"><br>Quanto falta repassar a cada fornecedor.</td>
+  </tr>
+</table>
+
+Página pública e telas reais do sistema, executado localmente com uma loja fictícia: peças, fornecedoras, clientes e vendas foram inventados para esta demonstração.
 
 [Visitar o Estocador](https://estocador.clasure.com.br)
 
@@ -28,9 +45,19 @@ Sistema de gestão e agendamento para barbearias. Reúne agenda, serviços, prof
 
 Node.js, Express, EJS e SQLite.
 
-![Dashboard do BarberIA com dados fictícios](assets/projects/barberia.png)
+![Visão geral do BarberIA com faturamento e próximos horários fictícios](assets/projects/barberia.png)
 
-Aplicação real executada localmente com agenda, clientes e financeiro fictícios em banco de teste isolado.
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/barberia-agenda.png" alt="Agenda do dia no BarberIA, com clientes fictícios" width="100%"><br>Agenda do dia.</td>
+    <td width="50%" valign="top"><img src="assets/projects/barberia-financeiro.png" alt="Financeiro do BarberIA com receitas, despesas e resultado fictícios" width="100%"><br>Receitas e despesas do mês.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/barberia-site.png" alt="Página inicial do BarberIA" width="100%"><br>Página pública.</td>
+  </tr>
+</table>
+
+Página pública e aplicação real executada localmente com agenda, clientes e financeiro fictícios em banco de teste isolado.
 
 [Visitar o BarberIA](https://barberia.clasure.com.br)
 
@@ -40,13 +67,19 @@ Triagem de candidatos com evidência, criada pela Clasure em parceria com a Trai
 
 Python, FastAPI, TypeScript, Next.js, SQLite e Docker.
 
-![Início do Crivo, com as vagas abertas e quantos candidatos já foram avaliados](assets/projects/crivo-inicio.png)
+![Página inicial do Crivo com o mascote Faro segurando um currículo](assets/projects/crivo.png)
 
-![Ranking de candidatos de uma vaga no Crivo](assets/projects/crivo-ranking.png)
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/crivo-inicio.png" alt="Início do Crivo com as vagas abertas e quantos candidatos já foram avaliados" width="100%"><br>Vagas abertas, com candidatos fictícios.</td>
+    <td width="50%" valign="top"><img src="assets/projects/crivo-ranking.png" alt="Ranking de candidatos fictícios de uma vaga no Crivo" width="100%"><br>Ranking de uma vaga.</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/crivo-evidencias.png" alt="Evidências de um candidato fictício no Crivo, requisito por requisito" width="100%"><br>O trecho do currículo que comprova cada requisito.</td>
+  </tr>
+</table>
 
-![Evidências de um candidato no Crivo: cada requisito com o trecho do currículo que o comprova](assets/projects/crivo-evidencias.png)
-
-Telas reais do sistema, executado localmente com uma empresa, vagas e candidatos fictícios criados só para esta demonstração. A triagem foi rodada de verdade, com as regras locais. Nenhum currículo, candidato ou conta real aparece.
+Página pública e telas reais do sistema, executado localmente com uma empresa, vagas e candidatos fictícios criados só para esta demonstração. A triagem foi rodada de verdade, com as regras locais. Nenhum currículo, candidato ou conta real aparece.
 
 [Conhecer o Crivo](https://crivo.clasure.com.br) · Código privado
 
@@ -56,7 +89,14 @@ Site institucional e vitrine de veículos, com painel administrativo e integraç
 
 React, TypeScript, Vite, PHP e SQLite.
 
-![Site da Auto Bellini Veículos](assets/projects/auto-bellini.png)
+![Página inicial da Auto Bellini Veículos](assets/projects/auto-bellini.png)
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/auto-bellini-estoque.png" alt="Página de estoque da Auto Bellini com os veículos em oferta" width="100%"><br>Ofertas da página de estoque.</td>
+    <td width="50%" valign="top"><img src="assets/projects/auto-bellini-veiculo.png" alt="Página de um veículo no site da Auto Bellini" width="100%"><br>Página de um veículo.</td>
+  </tr>
+</table>
 
 [Visitar a Auto Bellini](https://autobelliniveiculos.com.br)
 
@@ -66,7 +106,14 @@ Loja de roupas oversized e fitness integrada ao Estocador. O sistema de estoque 
 
 JavaScript, TypeScript, Node.js e SQLite.
 
-![Loja HEYO](assets/projects/heyo.png)
+![Página inicial da loja HEYO](assets/projects/heyo.png)
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/heyo-colecao.png" alt="Coleção da HEYO com quatro camisetas, cores, tamanhos e preços" width="100%"><br>Coleção, com cores e tamanhos.</td>
+    <td width="50%" valign="top"><img src="assets/projects/heyo-produto.png" alt="Página de uma camiseta na loja HEYO" width="100%"><br>Página de uma peça.</td>
+  </tr>
+</table>
 
 [Visitar a HEYO](https://useheyo.com.br)
 
@@ -76,7 +123,14 @@ Vitrine e loja online ligada ao catálogo do Estocador. O projeto reúne busca, 
 
 TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
 
-![Catálogo público da Casa ReKe Fantasias](assets/projects/casa-reke.png)
+![Página inicial da Casa Reke Fantasias](assets/projects/casa-reke.png)
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="assets/projects/casa-reke-catalogo.png" alt="Catálogo de máscaras da Casa Reke Fantasias" width="100%"><br>Catálogo ligado ao estoque.</td>
+    <td width="50%" valign="top"><img src="assets/projects/casa-reke-produto.png" alt="Página de uma máscara na loja Casa Reke Fantasias" width="100%"><br>Página de uma peça.</td>
+  </tr>
+</table>
 
 [Visitar a Casa ReKe](https://fantasias.clasure.com.br)
 
