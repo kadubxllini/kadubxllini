@@ -8,13 +8,6 @@ Na Clasure, desenvolvemos sites e sistemas para empresas. O site institucional a
 
 ![Página inicial da Clasure](assets/projects/clasure.png)
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/projects/clasure-servicos.png" alt="Seção de serviços da Clasure: sites, sistemas sob medida e automações" width="100%"><br>Serviços, na página inicial.</td>
-    <td width="50%" valign="top"><img src="assets/projects/clasure-projetos.png" alt="Página de projetos da Clasure" width="100%"><br>Página de projetos.</td>
-  </tr>
-</table>
-
 [Visitar a Clasure](https://clasure.com.br/)
 
 ## Estocador
@@ -91,13 +84,6 @@ React, TypeScript, Vite, PHP e SQLite.
 
 ![Página inicial da Auto Bellini Veículos](assets/projects/auto-bellini.png)
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/projects/auto-bellini-estoque.png" alt="Página de estoque da Auto Bellini com os veículos em oferta" width="100%"><br>Ofertas da página de estoque.</td>
-    <td width="50%" valign="top"><img src="assets/projects/auto-bellini-veiculo.png" alt="Página de um veículo no site da Auto Bellini" width="100%"><br>Página de um veículo.</td>
-  </tr>
-</table>
-
 [Visitar a Auto Bellini](https://autobelliniveiculos.com.br)
 
 ## HEYO
@@ -108,13 +94,6 @@ JavaScript, TypeScript, Node.js e SQLite.
 
 ![Página inicial da loja HEYO](assets/projects/heyo.png)
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/projects/heyo-colecao.png" alt="Coleção da HEYO com quatro camisetas, cores, tamanhos e preços" width="100%"><br>Coleção, com cores e tamanhos.</td>
-    <td width="50%" valign="top"><img src="assets/projects/heyo-produto.png" alt="Página de uma camiseta na loja HEYO" width="100%"><br>Página de uma peça.</td>
-  </tr>
-</table>
-
 [Visitar a HEYO](https://useheyo.com.br)
 
 ## Casa ReKe Fantasias
@@ -124,13 +103,6 @@ Vitrine e loja online ligada ao catálogo do Estocador. O projeto reúne busca, 
 TypeScript, React, Next.js, Vinext, Drizzle e SQLite.
 
 ![Página inicial da Casa Reke Fantasias](assets/projects/casa-reke.png)
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="assets/projects/casa-reke-catalogo.png" alt="Catálogo de máscaras da Casa Reke Fantasias" width="100%"><br>Catálogo ligado ao estoque.</td>
-    <td width="50%" valign="top"><img src="assets/projects/casa-reke-produto.png" alt="Página de uma máscara na loja Casa Reke Fantasias" width="100%"><br>Página de uma peça.</td>
-  </tr>
-</table>
 
 [Visitar a Casa ReKe](https://fantasias.clasure.com.br)
 
