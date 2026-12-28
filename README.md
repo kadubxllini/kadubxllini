@@ -1,6 +1,6 @@
 # Kadu Bellini
 
-Estudo **Sistemas de Informação na UFMS**, trabalho com suporte na **Malti Sistemas** e desenvolvo sistemas e automações para a **Trainner RH**, em Campo Grande, MS.
+Estudo **Sistemas de Informação na UFMS** e desenvolvo sistemas e automações para a **Trainner RH**, em Campo Grande, MS.
 
 Boa parte dos meus projetos começa com alguma coisa que vejo no dia a dia: uma rotina repetitiva, dados espalhados ou um sistema que poderia ser mais fácil de usar. Gosto de entender o processo, montar a solução e acompanhar o que acontece depois que ela entra em uso.
 
@@ -23,13 +23,13 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 
 ## Experiência
 
-**Malti Sistemas** · Analista de suporte · julho de 2026 até hoje
-
-Atendo quem usa o MaltiUp no dia a dia: tiro dúvidas, investigo erros e inconsistências e acompanho cada chamado até a solução. Quando um cliente precisa de um relatório sob medida, eu desenvolvo com SQL e FastReport.
-
 **Trainner RH** · Prestador de serviço · julho de 2026 até hoje
 
 Desenvolvo sistemas e automatizo processos da empresa, da criação à divulgação das vagas. Foi nessa fase que o RADAR, painel que acompanha os processos de recrutamento, ganhou sua versão mais completa.
+
+**Malti Sistemas** · Analista de suporte · julho a dezembro de 2026
+
+Atendia quem usava o MaltiUp no dia a dia: tirava dúvidas, investigava erros e inconsistências e acompanhava cada chamado até a solução. Quando um cliente precisava de um relatório sob medida, eu desenvolvia com SQL e FastReport.
 
 **Trainner RH** · Estagiário · março de 2024 a junho de 2026
 
@@ -107,7 +107,7 @@ Serviço independente para importar dados e URLs de fotos de anúncios do Shopca
 
 ## Outros trabalhos
 
-Além dos sites, trabalho com **SQL, Firebird e relatórios em FastReport**, incluindo consultas, manutenção e migração de bases. O suporte me aproxima dos problemas que aparecem quando alguém realmente depende do sistema para trabalhar.
+Além dos sites, trabalho com **SQL, Firebird e relatórios em FastReport**, incluindo consultas, manutenção e migração de bases. O suporte me aproximou dos problemas que aparecem quando alguém realmente depende do sistema para trabalhar.
 
 Também uso IA no desenvolvimento e monto fluxos com agentes para pesquisa, conteúdo e tarefas operacionais. Isso envolve integrar ferramentas, guardar o contexto necessário e conferir o resultado. Tenho trabalhado bastante com aprovações, recuperação de falhas e prevenção de ações duplicadas nesses fluxos.
 
