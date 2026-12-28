@@ -23,15 +23,15 @@ Trabalho com desenvolvimento web, integrações e automação. Também cuido da 
 
 ## Experiência
 
-**Trainner RH** · Prestador de serviço · julho de 2026 até hoje
+**Trainner RH** · Prestador de serviço · 07/2026 até hoje
 
 Desenvolvo sistemas e automatizo processos da empresa, da criação à divulgação das vagas. Foi nessa fase que o RADAR, painel que acompanha os processos de recrutamento, ganhou sua versão mais completa.
 
-**Malti Sistemas** · Analista de suporte · julho a dezembro de 2026
+**Malti Sistemas** · Analista de suporte · 07/2026 a 12/2026
 
 Atendia quem usava o MaltiUp no dia a dia: tirava dúvidas, investigava erros e inconsistências e acompanhava cada chamado até a solução. Quando um cliente precisava de um relatório sob medida, eu desenvolvia com SQL e FastReport.
 
-**Trainner RH** · Estagiário · março de 2024 a junho de 2026
+**Trainner RH** · Estagiário · 03/2024 a 06/2026
 
 Cuidava do cadastro e da divulgação de vagas, prestava suporte técnico e trabalhava com bancos de dados. Estudando como melhorar o trabalho, automatizei vários processos internos, criei ferramentas para a equipe e desenvolvi a primeira versão do RADAR, em Python e Flask.
 
